@@ -22,10 +22,10 @@ android {
 
     buildTypes {
         debug {
-            buildConfigField("String", "BASE_URL", "\"https://daily-wins-d43n.onrender.com\"")
+            buildConfigField("String", "BASE_URL", "\"https://dailygoals-8net.onrender.com\"")
         }
         release {
-            buildConfigField("String", "BASE_URL", "\"https://daily-wins-d43n.onrender.com\"")
+            buildConfigField("String", "BASE_URL", "\"https://dailygoals-8net.onrender.com\"")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
