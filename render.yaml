@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: daily-wins-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health

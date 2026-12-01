@@ -43,7 +43,7 @@ fun main() {
     val dotenv = dotenv { ignoreIfMissing = true }
     fun setting(name: String): String? = System.getenv(name) ?: dotenv[name]
 
-    val port = setting("PORT")?.toIntOrNull() ?: 8080
+    val port = setting("PORT")?.toIntOrNull() ?: 10000
     val mongoUri = setting("MONGODB_URI")
         ?.takeIf(String::isNotBlank)
         ?: error("MONGODB_URI is missing. Add your MongoDB Atlas URI to .env.")

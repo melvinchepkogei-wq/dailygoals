@@ -21,8 +21,8 @@ RUN groupadd --system app \
 COPY --from=build --chown=app:app \
     /workspace/build/install/kotlin-mongodb-backend/ ./
 
-ENV PORT=8080
-EXPOSE 8080
+ENV PORT=10000
+EXPOSE 10000
 
 USER app
 
