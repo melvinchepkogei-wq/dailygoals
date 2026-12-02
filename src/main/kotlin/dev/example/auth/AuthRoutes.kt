@@ -27,7 +27,7 @@ import java.util.Date
 
 private const val JWT_ISSUER = "daily-wins-api"
 private const val JWT_AUDIENCE = "daily-wins-client"
-private const val ACCESS_TOKEN_LIFETIME_SECONDS = 60 * 60L
+private const val ACCESS_TOKEN_LIFETIME_SECONDS = 24 * 60 * 60L
 private val emailPattern = Regex("^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$")
 private val logger = LoggerFactory.getLogger("dev.example.auth.AuthRoutes")
 
